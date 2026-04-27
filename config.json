@@ -1,1 +1,30 @@
-{"version": 1, "storage": "shared", "path": "sessions/"}
+{
+  "version": "1.0",
+  "shared_path": "~/hermes-shared",
+  "git_remote": "https://github.com/zzkkddrrjj/weixin_cli.git",
+  "sync": {
+    "auto_sync": true,
+    "interval_minutes": 5,
+    "retention_days": 30
+  },
+  "directories": {
+    "sessions": "sessions",
+    "skills": "skills",
+    "memory": "memory",
+    "configs": "configs"
+  },
+  "source_platforms": {
+    "hermes_cloud": {
+      "path": "sessions/hermes",
+      "enabled": true
+    },
+    "wechat_cli": {
+      "path": "sessions/wechat",
+      "enabled": true
+    },
+    "terminal_cli": {
+      "path": "sessions/terminal",
+      "enabled": true
+    }
+  }
+}
